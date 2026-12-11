@@ -1,6 +1,6 @@
 cask "creallo-atlas" do
-  version "1.13.12"
-  sha256 "5c91194d08a30b7905ff11aac83a896f4b6cd856ab83e9b9290b370b06edc009"
+  version "1.13.25"
+  sha256 "4375f3a0ba544216bcbad5caea087417c35a37b66100a8d6e1db61aa18569c26"
 
   url "https://atlas.creallo.com/download/atlas/mac/#{version}"
   name "Creallo Atlas"
